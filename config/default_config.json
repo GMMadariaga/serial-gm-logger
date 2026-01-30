@@ -1,0 +1,17 @@
+{
+    "connections": [],
+    "terminal_settings": {
+        "font_size": 10,
+        "font_family": "Consolas",
+        "theme": "dark",
+        "window_width": 800,
+        "window_height": 600,
+        "max_lines": 1000,
+        "update_interval": 50
+    },
+    "logging": {
+        "enabled": true,
+        "level": "INFO",
+        "backup_count": 5
+    }
+}

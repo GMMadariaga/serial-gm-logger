@@ -1,0 +1,55 @@
+# Entornos virtuales
+serial-gm-env/
+venv/
+env/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+logs/
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+
+# Archivos de backup
+backup/
+
+# Archivos de configuración sensibles
+*.key
+*.pem
+config/private.json
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Archivos de sistema de Windows
+*.exe
+*.dll
+*.msi
+*.msp
+*.local
+
+# Archivos de sistema de macOS
+*.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de sistema de Linux
+*~
+
+# Archivos de editor
+*.swp
+*.swo
+*~
